@@ -1,0 +1,8 @@
+Video URL:
+https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/26e32d031259d9a4/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/26e32d031259d9a4/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/j9z4Z8q8/Toonworld4all-Pokemon-S15-E09-The-Mighty-Accelguard-to-the-rescue-1080p-HEVC-10bit-JIO-WEB-DL-Multi.jpg
